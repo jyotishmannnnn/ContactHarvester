@@ -1,0 +1,34 @@
+# ContactHarvester dependencies (all free / open-source)
+
+# HTTP + parsing
+requests>=2.31.0
+httpx>=0.27.0
+beautifulsoup4>=4.12.3
+lxml>=5.2.0
+selectolax>=0.3.21
+tldextract>=5.1.2
+
+# Search engines (free). ddgs is the current name of duckduckgo-search.
+ddgs>=6.0.0
+
+# PDF text extraction
+pypdf>=4.2.0
+
+# NLP (offline). spaCy model downloaded separately:
+#   python -m spacy download en_core_web_sm
+spacy>=3.7.4
+
+# Email / DNS validation (free, no paid APIs)
+dnspython>=2.6.1
+
+# Export
+openpyxl>=3.1.2
+
+# Config
+PyYAML>=6.0.1
+
+# GUI (modern dark mode desktop)
+customtkinter>=5.2.2
+
+# Robots
+# (urllib.robotparser is stdlib — no dep needed)
